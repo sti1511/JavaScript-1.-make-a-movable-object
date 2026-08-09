@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    height: 100vh;
+    background-color: lightgrey;
+}
+
+#movable {
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+
+    left: 100px;
+    top: 100px;
+
+    background-color: blue;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items:center;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+    border-radius: 10px;
+}
